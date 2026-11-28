@@ -1,7 +1,7 @@
 {
-  "updated": "2026-11-27T23:00:04",
+  "updated": "2026-11-28T07:00:04",
   "month": "November 2026",
-  "as_of": "2026-11-27",
+  "as_of": "2026-11-28",
   "source": "carol_attygoals",
   "data": [
     {
@@ -108,9 +108,9 @@
       "firm_name": "Edward Law Group (Texas)",
       "state": "Texas",
       "monthly_goal": 167.0,
-      "gross": 234,
+      "gross": 235,
       "voided": 1,
-      "net": 233,
+      "net": 234,
       "owed": 0,
       "percent": 140
     },
@@ -298,11 +298,11 @@
       "firm_name": "Kanner & Pintaluga (Illinois)",
       "state": "Illinois",
       "monthly_goal": 48.0,
-      "gross": 122,
+      "gross": 123,
       "voided": 0,
-      "net": 122,
+      "net": 123,
       "owed": 0,
-      "percent": 254
+      "percent": 256
     },
     {
       "firm_name": "Kanner & Pintaluga (Indiana)",
@@ -398,11 +398,11 @@
       "firm_name": "Kanner & Pintaluga (Texas)",
       "state": "Texas",
       "monthly_goal": 50.0,
-      "gross": 76,
+      "gross": 78,
       "voided": 1,
-      "net": 75,
+      "net": 77,
       "owed": 0,
-      "percent": 150
+      "percent": 154
     },
     {
       "firm_name": "Kanner & Pintaluga (Wisconsin)",
@@ -668,11 +668,11 @@
       "firm_name": "Scarfone - FL",
       "state": "Florida",
       "monthly_goal": 50.0,
-      "gross": 86,
+      "gross": 87,
       "voided": 0,
-      "net": 86,
+      "net": 87,
       "owed": 0,
-      "percent": 172
+      "percent": 174
     },
     {
       "firm_name": "Scarfone - GA",
