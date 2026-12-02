@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T13:00:02",
+  "updated": "2026-12-02T15:00:02",
   "month": "December 2026",
   "as_of": "2026-12-02",
   "source": "carol_attygoals",
@@ -68,11 +68,11 @@
       "firm_name": "Big Ben Injury Lawyer (Florida)",
       "state": "Florida",
       "monthly_goal": 30.0,
-      "gross": 16,
+      "gross": 17,
       "voided": 0,
-      "net": 16,
-      "owed": 14.0,
-      "percent": 53
+      "net": 17,
+      "owed": 13.0,
+      "percent": 57
     },
     {
       "firm_name": "Big Ben Injury Lawyer (Illinois)",
@@ -108,11 +108,11 @@
       "firm_name": "Edward Law Group (Texas)",
       "state": "Texas",
       "monthly_goal": 167.0,
-      "gross": 8,
+      "gross": 6,
       "voided": 0,
-      "net": 8,
-      "owed": 159.0,
-      "percent": 5
+      "net": 6,
+      "owed": 161.0,
+      "percent": 4
     },
     {
       "firm_name": "Friedland & Associates (Illinois)",
@@ -148,11 +148,11 @@
       "firm_name": "Friedland & Associates (NY-NJ)",
       "state": "New Jersey",
       "monthly_goal": 30.0,
-      "gross": 1,
+      "gross": 3,
       "voided": 0,
-      "net": 1,
-      "owed": 29.0,
-      "percent": 3
+      "net": 3,
+      "owed": 27.0,
+      "percent": 10
     },
     {
       "firm_name": "Friedland & Associates (ORL)",
@@ -198,11 +198,11 @@
       "firm_name": "Hines Law (Georgia)",
       "state": "Georgia",
       "monthly_goal": 15.0,
-      "gross": 0,
+      "gross": 1,
       "voided": 0,
-      "net": 0,
-      "owed": 15.0,
-      "percent": 0
+      "net": 1,
+      "owed": 14.0,
+      "percent": 7
     },
     {
       "firm_name": "ION - WC",
@@ -298,11 +298,11 @@
       "firm_name": "Kanner & Pintaluga (Illinois)",
       "state": "Illinois",
       "monthly_goal": 48.0,
-      "gross": 5,
+      "gross": 7,
       "voided": 0,
-      "net": 5,
-      "owed": 43.0,
-      "percent": 10
+      "net": 7,
+      "owed": 41.0,
+      "percent": 15
     },
     {
       "firm_name": "Kanner & Pintaluga (Indiana)",
@@ -568,11 +568,11 @@
       "firm_name": "Robert Dominguez (Texas)",
       "state": "Texas",
       "monthly_goal": 20.0,
-      "gross": 2,
+      "gross": 3,
       "voided": 0,
-      "net": 2,
-      "owed": 18.0,
-      "percent": 10
+      "net": 3,
+      "owed": 17.0,
+      "percent": 15
     },
     {
       "firm_name": "Robert Dominguez (Virginia)",
@@ -588,11 +588,11 @@
       "firm_name": "Robert Dominguez (Washington)",
       "state": "Washington DC",
       "monthly_goal": 2.0,
-      "gross": 0,
+      "gross": 1,
       "voided": 0,
-      "net": 0,
-      "owed": 2.0,
-      "percent": 0
+      "net": 1,
+      "owed": 1.0,
+      "percent": 50
     },
     {
       "firm_name": "Robert Rubenstein (Boston)",
@@ -608,11 +608,11 @@
       "firm_name": "Robert Rubenstein (FL)",
       "state": "Florida",
       "monthly_goal": 140.0,
-      "gross": 12,
+      "gross": 11,
       "voided": 0,
-      "net": 12,
-      "owed": 128.0,
-      "percent": 9
+      "net": 11,
+      "owed": 129.0,
+      "percent": 8
     },
     {
       "firm_name": "Robert Rubenstein (NJ)",
