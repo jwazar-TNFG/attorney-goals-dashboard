@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-04T23:00:02",
+  "updated": "2026-12-05T07:00:02",
   "month": "December 2026",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "source": "carol_attygoals",
   "data": [
     {
@@ -648,11 +648,11 @@
       "firm_name": "RTR WC",
       "state": "Florida",
       "monthly_goal": 25.0,
-      "gross": 3,
+      "gross": 4,
       "voided": 0,
-      "net": 3,
-      "owed": 22.0,
-      "percent": 12
+      "net": 4,
+      "owed": 21.0,
+      "percent": 16
     },
     {
       "firm_name": "Scarfone - DC",
