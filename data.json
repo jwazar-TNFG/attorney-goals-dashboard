@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-05T23:00:02",
+  "updated": "2026-12-06T07:00:01",
   "month": "December 2026",
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "source": "carol_attygoals",
   "data": [
     {
@@ -438,11 +438,11 @@
       "firm_name": "Michael Kelly Injury Lawyers",
       "state": "Massachusetts",
       "monthly_goal": 50.0,
-      "gross": 44,
+      "gross": 47,
       "voided": 0,
-      "net": 44,
-      "owed": 6.0,
-      "percent": 88
+      "net": 47,
+      "owed": 3.0,
+      "percent": 94
     },
     {
       "firm_name": "Mike F - Texas",
