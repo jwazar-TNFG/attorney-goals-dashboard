@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-07T23:00:02",
+  "updated": "2026-12-08T07:00:02",
   "month": "December 2026",
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "source": "carol_attygoals",
   "data": [
     {
@@ -308,11 +308,11 @@
       "firm_name": "Kanner & Pintaluga (Indiana)",
       "state": "Indiana",
       "monthly_goal": 40.0,
-      "gross": 11,
+      "gross": 13,
       "voided": 0,
-      "net": 11,
-      "owed": 29.0,
-      "percent": 28
+      "net": 13,
+      "owed": 27.0,
+      "percent": 32
     },
     {
       "firm_name": "Kanner & Pintaluga (Kansas)",
