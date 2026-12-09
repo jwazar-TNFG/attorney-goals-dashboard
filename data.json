@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-08T23:00:02",
+  "updated": "2026-12-09T07:00:02",
   "month": "December 2026",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "source": "carol_attygoals",
   "data": [
     {
@@ -68,11 +68,11 @@
       "firm_name": "Big Ben Injury Lawyer (Florida)",
       "state": "Florida",
       "monthly_goal": 30.0,
-      "gross": 96,
+      "gross": 97,
       "voided": 0,
-      "net": 96,
+      "net": 97,
       "owed": 0,
-      "percent": 320
+      "percent": 323
     },
     {
       "firm_name": "Big Ben Injury Lawyer (Illinois)",
@@ -448,11 +448,11 @@
       "firm_name": "Mike F - Texas",
       "state": "Texas",
       "monthly_goal": 44.44,
-      "gross": 30,
+      "gross": 35,
       "voided": 0,
-      "net": 30,
-      "owed": 14.439999999999998,
-      "percent": 68
+      "net": 35,
+      "owed": 9.439999999999998,
+      "percent": 79
     },
     {
       "firm_name": "Newman Injury Law (Texas)",
@@ -568,11 +568,11 @@
       "firm_name": "Robert Dominguez (Texas)",
       "state": "Texas",
       "monthly_goal": 20.0,
-      "gross": 5,
+      "gross": 7,
       "voided": 0,
-      "net": 5,
-      "owed": 15.0,
-      "percent": 25
+      "net": 7,
+      "owed": 13.0,
+      "percent": 35
     },
     {
       "firm_name": "Robert Dominguez (Virginia)",
