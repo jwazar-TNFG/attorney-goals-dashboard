@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-10T23:00:02",
+  "updated": "2026-12-11T07:00:05",
   "month": "December 2026",
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "source": "carol_attygoals",
   "data": [
     {
@@ -108,21 +108,21 @@
       "firm_name": "Edward Law Group (Texas)",
       "state": "Texas",
       "monthly_goal": 167.0,
-      "gross": 75,
+      "gross": 77,
       "voided": 0,
-      "net": 75,
-      "owed": 92.0,
-      "percent": 45
+      "net": 77,
+      "owed": 90.0,
+      "percent": 46
     },
     {
       "firm_name": "Friedland & Associates (Illinois)",
       "state": "Illinois",
       "monthly_goal": 60.0,
-      "gross": 57,
+      "gross": 58,
       "voided": 0,
-      "net": 57,
-      "owed": 3.0,
-      "percent": 95
+      "net": 58,
+      "owed": 2.0,
+      "percent": 97
     },
     {
       "firm_name": "Friedland & Associates (JAC)",
@@ -398,11 +398,11 @@
       "firm_name": "Kanner & Pintaluga (Texas)",
       "state": "Texas",
       "monthly_goal": 50.0,
-      "gross": 51,
+      "gross": 52,
       "voided": 0,
-      "net": 51,
+      "net": 52,
       "owed": 0,
-      "percent": 102
+      "percent": 104
     },
     {
       "firm_name": "Kanner & Pintaluga (Wisconsin)",
@@ -578,11 +578,11 @@
       "firm_name": "Robert Dominguez (Virginia)",
       "state": "Virginia",
       "monthly_goal": 5.0,
-      "gross": 8,
+      "gross": 11,
       "voided": 0,
-      "net": 8,
+      "net": 11,
       "owed": 0,
-      "percent": 160
+      "percent": 220
     },
     {
       "firm_name": "Robert Dominguez (Washington)",
