@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-11T23:00:02",
+  "updated": "2026-12-12T07:00:02",
   "month": "December 2026",
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "source": "carol_attygoals",
   "data": [
     {
@@ -68,11 +68,11 @@
       "firm_name": "Big Ben Injury Lawyer (Florida)",
       "state": "Florida",
       "monthly_goal": 30.0,
-      "gross": 140,
+      "gross": 142,
       "voided": 1,
-      "net": 139,
+      "net": 141,
       "owed": 0,
-      "percent": 463
+      "percent": 470
     },
     {
       "firm_name": "Big Ben Injury Lawyer (Illinois)",
@@ -118,11 +118,11 @@
       "firm_name": "Friedland & Associates (Illinois)",
       "state": "Illinois",
       "monthly_goal": 60.0,
-      "gross": 62,
+      "gross": 64,
       "voided": 0,
-      "net": 62,
+      "net": 64,
       "owed": 0,
-      "percent": 103
+      "percent": 107
     },
     {
       "firm_name": "Friedland & Associates (JAC)",
@@ -198,11 +198,11 @@
       "firm_name": "Hines Law (Georgia)",
       "state": "Georgia",
       "monthly_goal": 15.0,
-      "gross": 3,
+      "gross": 4,
       "voided": 0,
-      "net": 3,
-      "owed": 12.0,
-      "percent": 20
+      "net": 4,
+      "owed": 11.0,
+      "percent": 27
     },
     {
       "firm_name": "ION - WC",
@@ -228,11 +228,11 @@
       "firm_name": "Jimmy De La Espriella (Texas)",
       "state": "Texas",
       "monthly_goal": 20.0,
-      "gross": 2,
+      "gross": 3,
       "voided": 0,
-      "net": 2,
-      "owed": 18.0,
-      "percent": 10
+      "net": 3,
+      "owed": 17.0,
+      "percent": 15
     },
     {
       "firm_name": "Kanner & Pintaluga (Alabama)",
@@ -398,11 +398,11 @@
       "firm_name": "Kanner & Pintaluga (Texas)",
       "state": "Texas",
       "monthly_goal": 50.0,
-      "gross": 56,
+      "gross": 57,
       "voided": 0,
-      "net": 56,
+      "net": 57,
       "owed": 0,
-      "percent": 112
+      "percent": 114
     },
     {
       "firm_name": "Kanner & Pintaluga (Wisconsin)",
