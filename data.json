@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-12T23:00:02",
+  "updated": "2026-12-13T07:00:03",
   "month": "December 2026",
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "source": "carol_attygoals",
   "data": [
     {
@@ -268,11 +268,11 @@
       "firm_name": "Kanner & Pintaluga (Colorado)",
       "state": "Colorado",
       "monthly_goal": 17.0,
-      "gross": 21,
+      "gross": 22,
       "voided": 0,
-      "net": 21,
+      "net": 22,
       "owed": 0,
-      "percent": 124
+      "percent": 129
     },
     {
       "firm_name": "Kanner & Pintaluga (Florida)",
@@ -758,11 +758,11 @@
       "firm_name": "Steinger, Greene & Feiner",
       "state": "Florida",
       "monthly_goal": 40.0,
-      "gross": 13,
+      "gross": 14,
       "voided": 0,
-      "net": 13,
-      "owed": 27.0,
-      "percent": 32
+      "net": 14,
+      "owed": 26.0,
+      "percent": 35
     },
     {
       "firm_name": "Steve Kerman - David M B - WC",
@@ -928,11 +928,11 @@
       "firm_name": "Your insurance Attorney (TX)",
       "state": "Texas",
       "monthly_goal": 40.0,
-      "gross": 7,
+      "gross": 9,
       "voided": 0,
-      "net": 7,
-      "owed": 33.0,
-      "percent": 18
+      "net": 9,
+      "owed": 31.0,
+      "percent": 22
     }
   ]
 }
