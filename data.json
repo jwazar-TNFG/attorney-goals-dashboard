@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-13T23:00:02",
+  "updated": "2026-12-14T07:00:02",
   "month": "December 2026",
-  "as_of": "2026-12-13",
+  "as_of": "2026-12-14",
   "source": "carol_attygoals",
   "data": [
     {
@@ -108,10 +108,10 @@
       "firm_name": "Edward Law Group (Texas)",
       "state": "Texas",
       "monthly_goal": 167.0,
-      "gross": 108,
+      "gross": 109,
       "voided": 0,
-      "net": 108,
-      "owed": 59.0,
+      "net": 109,
+      "owed": 58.0,
       "percent": 65
     },
     {
@@ -398,11 +398,11 @@
       "firm_name": "Kanner & Pintaluga (Texas)",
       "state": "Texas",
       "monthly_goal": 50.0,
-      "gross": 62,
+      "gross": 63,
       "voided": 0,
-      "net": 62,
+      "net": 63,
       "owed": 0,
-      "percent": 124
+      "percent": 126
     },
     {
       "firm_name": "Kanner & Pintaluga (Wisconsin)",
