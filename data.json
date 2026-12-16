@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-15T23:00:03",
+  "updated": "2026-12-16T07:00:02",
   "month": "December 2026",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "source": "carol_attygoals",
   "data": [
     {
@@ -198,11 +198,11 @@
       "firm_name": "Hines Law (Georgia)",
       "state": "Georgia",
       "monthly_goal": 15.0,
-      "gross": 6,
+      "gross": 7,
       "voided": 0,
-      "net": 6,
-      "owed": 9.0,
-      "percent": 40
+      "net": 7,
+      "owed": 8.0,
+      "percent": 47
     },
     {
       "firm_name": "ION - WC",
@@ -668,11 +668,11 @@
       "firm_name": "Scarfone - FL",
       "state": "Florida",
       "monthly_goal": 50.0,
-      "gross": 35,
+      "gross": 36,
       "voided": 0,
-      "net": 35,
-      "owed": 15.0,
-      "percent": 70
+      "net": 36,
+      "owed": 14.0,
+      "percent": 72
     },
     {
       "firm_name": "Scarfone - GA",
