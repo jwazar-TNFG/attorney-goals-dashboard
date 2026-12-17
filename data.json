@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-16T23:00:03",
+  "updated": "2026-12-17T07:00:03",
   "month": "December 2026",
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "source": "carol_attygoals",
   "data": [
     {
@@ -148,11 +148,11 @@
       "firm_name": "Friedland & Associates (NY-NJ)",
       "state": "New Jersey",
       "monthly_goal": 30.0,
-      "gross": 59,
+      "gross": 60,
       "voided": 0,
-      "net": 59,
+      "net": 60,
       "owed": 0,
-      "percent": 197
+      "percent": 200
     },
     {
       "firm_name": "Friedland & Associates (ORL)",
@@ -448,11 +448,11 @@
       "firm_name": "Mike F - Texas",
       "state": "Texas",
       "monthly_goal": 44.44,
-      "gross": 52,
+      "gross": 53,
       "voided": 0,
-      "net": 52,
+      "net": 53,
       "owed": 0,
-      "percent": 117
+      "percent": 119
     },
     {
       "firm_name": "Newman Injury Law (Texas)",
