@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-18T23:00:04",
+  "updated": "2026-12-19T07:00:04",
   "month": "December 2026",
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-19",
   "source": "carol_attygoals",
   "data": [
     {
@@ -68,11 +68,11 @@
       "firm_name": "Big Ben Injury Lawyer (Florida)",
       "state": "Florida",
       "monthly_goal": 30.0,
-      "gross": 176,
+      "gross": 177,
       "voided": 2,
-      "net": 174,
+      "net": 175,
       "owed": 0,
-      "percent": 580
+      "percent": 583
     },
     {
       "firm_name": "Big Ben Injury Lawyer (Illinois)",
@@ -108,21 +108,21 @@
       "firm_name": "Edward Law Group (Texas)",
       "state": "Texas",
       "monthly_goal": 167.0,
-      "gross": 171,
+      "gross": 172,
       "voided": 0,
-      "net": 171,
+      "net": 172,
       "owed": 0,
-      "percent": 102
+      "percent": 103
     },
     {
       "firm_name": "Friedland & Associates (Illinois)",
       "state": "Illinois",
       "monthly_goal": 60.0,
-      "gross": 101,
+      "gross": 104,
       "voided": 0,
-      "net": 101,
+      "net": 104,
       "owed": 0,
-      "percent": 168
+      "percent": 173
     },
     {
       "firm_name": "Friedland & Associates (JAC)",
@@ -198,11 +198,11 @@
       "firm_name": "Hines Law (Georgia)",
       "state": "Georgia",
       "monthly_goal": 15.0,
-      "gross": 8,
+      "gross": 9,
       "voided": 0,
-      "net": 8,
-      "owed": 7.0,
-      "percent": 53
+      "net": 9,
+      "owed": 6.0,
+      "percent": 60
     },
     {
       "firm_name": "ION - WC",
@@ -538,11 +538,11 @@
       "firm_name": "Robert Dominguez (Georgia)",
       "state": "Georgia",
       "monthly_goal": 20.0,
-      "gross": 3,
+      "gross": 4,
       "voided": 0,
-      "net": 3,
-      "owed": 17.0,
-      "percent": 15
+      "net": 4,
+      "owed": 16.0,
+      "percent": 20
     },
     {
       "firm_name": "Robert Dominguez (Maryland)",
@@ -668,11 +668,11 @@
       "firm_name": "Scarfone - FL",
       "state": "Florida",
       "monthly_goal": 50.0,
-      "gross": 40,
+      "gross": 41,
       "voided": 0,
-      "net": 40,
-      "owed": 10.0,
-      "percent": 80
+      "net": 41,
+      "owed": 9.0,
+      "percent": 82
     },
     {
       "firm_name": "Scarfone - GA",
@@ -918,11 +918,11 @@
       "firm_name": "Your Insurance Attorney (NC)",
       "state": "North Carolina",
       "monthly_goal": 35.0,
-      "gross": 46,
+      "gross": 47,
       "voided": 1,
-      "net": 45,
+      "net": 46,
       "owed": 0,
-      "percent": 129
+      "percent": 131
     },
     {
       "firm_name": "Your insurance Attorney (TX)",
