@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-19T23:00:04",
+  "updated": "2026-12-20T07:00:05",
   "month": "December 2026",
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-20",
   "source": "carol_attygoals",
   "data": [
     {
@@ -48,19 +48,19 @@
       "firm_name": "Bernheim Kelly Battista & Bliss (Wc)",
       "state": "Florida",
       "monthly_goal": 10.0,
-      "gross": 6,
+      "gross": 7,
       "voided": 0,
-      "net": 6,
-      "owed": 4.0,
-      "percent": 60
+      "net": 7,
+      "owed": 3.0,
+      "percent": 70
     },
     {
       "firm_name": "Big Ben Injury Lawyer (Colorado)",
       "state": "Colorado",
       "monthly_goal": 0.0,
-      "gross": 25,
+      "gross": 28,
       "voided": 0,
-      "net": 25,
+      "net": 28,
       "owed": 0,
       "percent": 0
     },
@@ -78,11 +78,11 @@
       "firm_name": "Big Ben Injury Lawyer (Illinois)",
       "state": "Illinois",
       "monthly_goal": 10.0,
-      "gross": 20,
+      "gross": 21,
       "voided": 0,
-      "net": 20,
+      "net": 21,
       "owed": 0,
-      "percent": 200
+      "percent": 210
     },
     {
       "firm_name": "Buckeye Law (Ohio)",
@@ -108,31 +108,31 @@
       "firm_name": "Edward Law Group (Texas)",
       "state": "Texas",
       "monthly_goal": 167.0,
-      "gross": 182,
+      "gross": 187,
       "voided": 0,
-      "net": 182,
+      "net": 187,
       "owed": 0,
-      "percent": 109
+      "percent": 112
     },
     {
       "firm_name": "Friedland & Associates (Illinois)",
       "state": "Illinois",
       "monthly_goal": 60.0,
-      "gross": 110,
+      "gross": 115,
       "voided": 0,
-      "net": 110,
+      "net": 115,
       "owed": 0,
-      "percent": 183
+      "percent": 192
     },
     {
       "firm_name": "Friedland & Associates (JAC)",
       "state": "Florida",
       "monthly_goal": 35.0,
-      "gross": 10,
+      "gross": 11,
       "voided": 0,
-      "net": 10,
-      "owed": 25.0,
-      "percent": 29
+      "net": 11,
+      "owed": 24.0,
+      "percent": 31
     },
     {
       "firm_name": "Friedland & Associates (MA)",
@@ -148,11 +148,11 @@
       "firm_name": "Friedland & Associates (NY-NJ)",
       "state": "New Jersey",
       "monthly_goal": 30.0,
-      "gross": 69,
+      "gross": 70,
       "voided": 0,
-      "net": 69,
+      "net": 70,
       "owed": 0,
-      "percent": 230
+      "percent": 233
     },
     {
       "firm_name": "Friedland & Associates (ORL)",
@@ -288,11 +288,11 @@
       "firm_name": "Kanner & Pintaluga (Georgia)",
       "state": "Georgia",
       "monthly_goal": 65.0,
-      "gross": 82,
+      "gross": 83,
       "voided": 0,
-      "net": 82,
+      "net": 83,
       "owed": 0,
-      "percent": 126
+      "percent": 128
     },
     {
       "firm_name": "Kanner & Pintaluga (Illinois)",
@@ -388,11 +388,11 @@
       "firm_name": "Kanner & Pintaluga (SC)",
       "state": "South Carolina",
       "monthly_goal": 30.0,
-      "gross": 53,
+      "gross": 54,
       "voided": 0,
-      "net": 53,
+      "net": 54,
       "owed": 0,
-      "percent": 177
+      "percent": 180
     },
     {
       "firm_name": "Kanner & Pintaluga (Texas)",
@@ -408,11 +408,11 @@
       "firm_name": "Kanner & Pintaluga (Wisconsin)",
       "state": "Wisconsin",
       "monthly_goal": 7.0,
-      "gross": 36,
+      "gross": 38,
       "voided": 0,
-      "net": 36,
+      "net": 38,
       "owed": 0,
-      "percent": 514
+      "percent": 543
     },
     {
       "firm_name": "KNR Legal",
@@ -438,11 +438,11 @@
       "firm_name": "Michael Kelly Injury Lawyers",
       "state": "Massachusetts",
       "monthly_goal": 50.0,
-      "gross": 167,
+      "gross": 170,
       "voided": 0,
-      "net": 167,
+      "net": 170,
       "owed": 0,
-      "percent": 334
+      "percent": 340
     },
     {
       "firm_name": "Mike F - Texas",
@@ -528,11 +528,11 @@
       "firm_name": "Robert Dominguez (Colorado)",
       "state": "Colorado",
       "monthly_goal": 45.0,
-      "gross": 23,
+      "gross": 25,
       "voided": 1,
-      "net": 22,
-      "owed": 23.0,
-      "percent": 49
+      "net": 24,
+      "owed": 21.0,
+      "percent": 53
     },
     {
       "firm_name": "Robert Dominguez (Georgia)",
@@ -668,11 +668,11 @@
       "firm_name": "Scarfone - FL",
       "state": "Florida",
       "monthly_goal": 50.0,
-      "gross": 41,
+      "gross": 43,
       "voided": 0,
-      "net": 41,
-      "owed": 9.0,
-      "percent": 82
+      "net": 43,
+      "owed": 7.0,
+      "percent": 86
     },
     {
       "firm_name": "Scarfone - GA",
@@ -898,11 +898,11 @@
       "firm_name": "Your Insurance Attorney (Florida)",
       "state": "Florida",
       "monthly_goal": 50.0,
-      "gross": 29,
+      "gross": 30,
       "voided": 0,
-      "net": 29,
-      "owed": 21.0,
-      "percent": 58
+      "net": 30,
+      "owed": 20.0,
+      "percent": 60
     },
     {
       "firm_name": "Your Insurance Attorney (Georgia)",
@@ -918,11 +918,11 @@
       "firm_name": "Your Insurance Attorney (NC)",
       "state": "North Carolina",
       "monthly_goal": 35.0,
-      "gross": 47,
+      "gross": 49,
       "voided": 0,
-      "net": 47,
+      "net": 49,
       "owed": 0,
-      "percent": 134
+      "percent": 140
     },
     {
       "firm_name": "Your insurance Attorney (TX)",
