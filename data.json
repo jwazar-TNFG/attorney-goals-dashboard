@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-20T23:00:04",
+  "updated": "2026-12-21T07:00:05",
   "month": "December 2026",
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "source": "carol_attygoals",
   "data": [
     {
@@ -108,11 +108,11 @@
       "firm_name": "Edward Law Group (Texas)",
       "state": "Texas",
       "monthly_goal": 167.0,
-      "gross": 201,
+      "gross": 202,
       "voided": 0,
-      "net": 201,
+      "net": 202,
       "owed": 0,
-      "percent": 120
+      "percent": 121
     },
     {
       "firm_name": "Friedland & Associates (Illinois)",
@@ -138,9 +138,9 @@
       "firm_name": "Friedland & Associates (MA)",
       "state": "Massachusetts",
       "monthly_goal": 0.0,
-      "gross": 23,
+      "gross": 24,
       "voided": 0,
-      "net": 23,
+      "net": 24,
       "owed": 0,
       "percent": 0
     },
@@ -308,11 +308,11 @@
       "firm_name": "Kanner & Pintaluga (Indiana)",
       "state": "Indiana",
       "monthly_goal": 40.0,
-      "gross": 59,
+      "gross": 60,
       "voided": 0,
-      "net": 59,
+      "net": 60,
       "owed": 0,
-      "percent": 148
+      "percent": 150
     },
     {
       "firm_name": "Kanner & Pintaluga (Kansas)",
