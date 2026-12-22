@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-21T23:00:04",
+  "updated": "2026-12-22T07:00:05",
   "month": "December 2026",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "source": "carol_attygoals",
   "data": [
     {
@@ -108,21 +108,21 @@
       "firm_name": "Edward Law Group (Texas)",
       "state": "Texas",
       "monthly_goal": 167.0,
-      "gross": 211,
+      "gross": 212,
       "voided": 0,
-      "net": 211,
+      "net": 212,
       "owed": 0,
-      "percent": 126
+      "percent": 127
     },
     {
       "firm_name": "Friedland & Associates (Illinois)",
       "state": "Illinois",
       "monthly_goal": 60.0,
-      "gross": 126,
+      "gross": 128,
       "voided": 0,
-      "net": 126,
+      "net": 128,
       "owed": 0,
-      "percent": 210
+      "percent": 213
     },
     {
       "firm_name": "Friedland & Associates (JAC)",
@@ -668,11 +668,11 @@
       "firm_name": "Scarfone - FL",
       "state": "Florida",
       "monthly_goal": 50.0,
-      "gross": 50,
+      "gross": 51,
       "voided": 0,
-      "net": 50,
+      "net": 51,
       "owed": 0,
-      "percent": 100
+      "percent": 102
     },
     {
       "firm_name": "Scarfone - GA",
