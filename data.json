@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-22T23:00:05",
+  "updated": "2026-12-23T07:00:05",
   "month": "December 2026",
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "source": "carol_attygoals",
   "data": [
     {
@@ -118,11 +118,11 @@
       "firm_name": "Friedland & Associates (Illinois)",
       "state": "Illinois",
       "monthly_goal": 60.0,
-      "gross": 135,
+      "gross": 137,
       "voided": 0,
-      "net": 135,
+      "net": 137,
       "owed": 0,
-      "percent": 225
+      "percent": 228
     },
     {
       "firm_name": "Friedland & Associates (JAC)",
@@ -288,21 +288,21 @@
       "firm_name": "Kanner & Pintaluga (Georgia)",
       "state": "Georgia",
       "monthly_goal": 65.0,
-      "gross": 95,
+      "gross": 98,
       "voided": 0,
-      "net": 95,
+      "net": 98,
       "owed": 0,
-      "percent": 146
+      "percent": 151
     },
     {
       "firm_name": "Kanner & Pintaluga (Illinois)",
       "state": "Illinois",
       "monthly_goal": 48.0,
-      "gross": 116,
+      "gross": 117,
       "voided": 0,
-      "net": 116,
+      "net": 117,
       "owed": 0,
-      "percent": 242
+      "percent": 244
     },
     {
       "firm_name": "Kanner & Pintaluga (Indiana)",
