@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-26T23:00:04",
+  "updated": "2026-12-27T07:00:05",
   "month": "December 2026",
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "source": "carol_attygoals",
   "data": [
     {
@@ -118,11 +118,11 @@
       "firm_name": "Friedland & Associates (Illinois)",
       "state": "Illinois",
       "monthly_goal": 60.0,
-      "gross": 161,
+      "gross": 162,
       "voided": 0,
-      "net": 161,
+      "net": 162,
       "owed": 0,
-      "percent": 268
+      "percent": 270
     },
     {
       "firm_name": "Friedland & Associates (JAC)",
@@ -148,11 +148,11 @@
       "firm_name": "Friedland & Associates (NY-NJ)",
       "state": "New Jersey",
       "monthly_goal": 30.0,
-      "gross": 86,
+      "gross": 87,
       "voided": 0,
-      "net": 86,
+      "net": 87,
       "owed": 0,
-      "percent": 287
+      "percent": 290
     },
     {
       "firm_name": "Friedland & Associates (ORL)",
@@ -288,11 +288,11 @@
       "firm_name": "Kanner & Pintaluga (Georgia)",
       "state": "Georgia",
       "monthly_goal": 65.0,
-      "gross": 111,
+      "gross": 112,
       "voided": 0,
-      "net": 111,
+      "net": 112,
       "owed": 0,
-      "percent": 171
+      "percent": 172
     },
     {
       "firm_name": "Kanner & Pintaluga (Illinois)",
@@ -308,11 +308,11 @@
       "firm_name": "Kanner & Pintaluga (Indiana)",
       "state": "Indiana",
       "monthly_goal": 40.0,
-      "gross": 67,
+      "gross": 68,
       "voided": 0,
-      "net": 67,
+      "net": 68,
       "owed": 0,
-      "percent": 168
+      "percent": 170
     },
     {
       "firm_name": "Kanner & Pintaluga (Kansas)",
@@ -378,11 +378,11 @@
       "firm_name": "Kanner & Pintaluga (Pennsylvania)",
       "state": "Pennsylvania",
       "monthly_goal": 45.0,
-      "gross": 61,
+      "gross": 62,
       "voided": 0,
-      "net": 61,
+      "net": 62,
       "owed": 0,
-      "percent": 136
+      "percent": 138
     },
     {
       "firm_name": "Kanner & Pintaluga (SC)",
@@ -628,11 +628,11 @@
       "firm_name": "Robert Rubenstein (NY)",
       "state": "New York",
       "monthly_goal": 20.0,
-      "gross": 64,
+      "gross": 65,
       "voided": 0,
-      "net": 64,
+      "net": 65,
       "owed": 0,
-      "percent": 320
+      "percent": 325
     },
     {
       "firm_name": "Rosenberg & Rosenberg WC",
@@ -898,11 +898,11 @@
       "firm_name": "Your Insurance Attorney (Florida)",
       "state": "Florida",
       "monthly_goal": 50.0,
-      "gross": 39,
+      "gross": 40,
       "voided": 0,
-      "net": 39,
-      "owed": 11.0,
-      "percent": 78
+      "net": 40,
+      "owed": 10.0,
+      "percent": 80
     },
     {
       "firm_name": "Your Insurance Attorney (Georgia)",
