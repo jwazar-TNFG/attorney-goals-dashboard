@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-27T23:00:05",
+  "updated": "2026-12-28T07:00:05",
   "month": "December 2026",
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-28",
   "source": "carol_attygoals",
   "data": [
     {
@@ -668,11 +668,11 @@
       "firm_name": "Scarfone - FL",
       "state": "Florida",
       "monthly_goal": 50.0,
-      "gross": 66,
+      "gross": 69,
       "voided": 2,
-      "net": 64,
+      "net": 67,
       "owed": 0,
-      "percent": 128
+      "percent": 134
     },
     {
       "firm_name": "Scarfone - GA",
@@ -738,11 +738,11 @@
       "firm_name": "Shulman & Hill (WC)",
       "state": "New York",
       "monthly_goal": 20.0,
-      "gross": 24,
+      "gross": 25,
       "voided": 0,
-      "net": 24,
+      "net": 25,
       "owed": 0,
-      "percent": 120
+      "percent": 125
     },
     {
       "firm_name": "Shulman & Hill Lawfirm (MVA)",
