@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-29T23:00:01",
+  "updated": "2026-12-30T07:00:01",
   "month": "December 2026",
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "source": "carol_attygoals",
   "data": [
     {
@@ -288,11 +288,11 @@
       "firm_name": "Kanner & Pintaluga (Georgia)",
       "state": "Georgia",
       "monthly_goal": 65.0,
-      "gross": 135,
+      "gross": 137,
       "voided": 0,
-      "net": 135,
+      "net": 137,
       "owed": 0,
-      "percent": 208
+      "percent": 211
     },
     {
       "firm_name": "Kanner & Pintaluga (Illinois)",
@@ -668,11 +668,11 @@
       "firm_name": "Scarfone - FL",
       "state": "Florida",
       "monthly_goal": 50.0,
-      "gross": 75,
+      "gross": 76,
       "voided": 1,
-      "net": 74,
+      "net": 75,
       "owed": 0,
-      "percent": 148
+      "percent": 150
     },
     {
       "firm_name": "Scarfone - GA",
