@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-30T23:00:01",
+  "updated": "2026-12-31T07:00:01",
   "month": "December 2026",
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "source": "carol_attygoals",
   "data": [
     {
@@ -28,11 +28,11 @@
       "firm_name": "Bader Law",
       "state": "Georgia",
       "monthly_goal": 50.0,
-      "gross": 119,
+      "gross": 120,
       "voided": 0,
-      "net": 119,
+      "net": 120,
       "owed": 0,
-      "percent": 238
+      "percent": 240
     },
     {
       "firm_name": "Bernheim Kelly Battista & Bliss (TN)",
@@ -528,11 +528,11 @@
       "firm_name": "Robert Dominguez (Colorado)",
       "state": "Colorado",
       "monthly_goal": 45.0,
-      "gross": 40,
+      "gross": 41,
       "voided": 0,
-      "net": 40,
-      "owed": 5.0,
-      "percent": 89
+      "net": 41,
+      "owed": 4.0,
+      "percent": 91
     },
     {
       "firm_name": "Robert Dominguez (Georgia)",
